@@ -63,14 +63,14 @@ const icon = z.enum(ICON_NAMES);
 
 /**
  * Wspólne pola każdego bloku-sekcji. `background` robi rytm strony —
- * naprzemienne `paper` / `mist` / `deep` / `glass` zamiast jednej białej
+ * naprzemienne `paper` / `mist` zamiast jednej białej
  * płachty od nagłówka do stopki. `anchor` daje adres z kotwicą, na który
  * linkuje stopka (np. /uslugi-szklarskie#kabiny).
  */
 const sectionShape = {
   eyebrow: z.string().optional(),
   anchor: z.string().optional(),
-  background: z.enum(['paper', 'mist', 'deep', 'glass']).default('paper'),
+  background: z.enum(['paper', 'mist']).default('paper'),
   tight: z.boolean().default(false),
 };
 

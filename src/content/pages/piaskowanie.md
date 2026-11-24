@@ -64,7 +64,6 @@ blocks:
           - "płyty nagrobne"
 
   - type: "imageGallery"
-    background: "glass"
     anchor: "wzory"
     eyebrow: "Realizacje"
     heading: "Wzory na szkle i lustrach"

@@ -10,7 +10,7 @@ hero:
   heading: "Kontakt"
   subheading: >-
     Zakład przy ul. Andrzeja 26 w Pruszkowie. Najszybciej załatwimy sprawę
-    telefonicznie — przy prostych zleceniach cenę podajemy jeszcze w trakcie rozmowy.
+    telefonicznie.
 blocks:
   - type: "contact"
     eyebrow: "Dane kontaktowe"
@@ -31,7 +31,7 @@ blocks:
     eyebrow: "Zanim zadzwonisz"
     heading: "Co warto mieć pod ręką"
     intro: >-
-      Te trzy informacje wystarczą, żebyśmy podali cenę od razu, bez drugiego telefonu.
+      Te trzy informacje wystarczą, żebyśmy przygotowali wycenę bez drugiego telefonu.
     items:
       - title: "Wymiary"
         body: >-
@@ -55,7 +55,6 @@ blocks:
       na konkretną godzinę.
 
   - type: "faq"
-    background: "deep"
     eyebrow: "Częste pytania"
     heading: "Dojazd i godziny"
     items:

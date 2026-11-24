@@ -35,7 +35,6 @@ blocks:
       - "Szkło obrazkowe 2 mm i antyrefleksyjne 2 mm"
 
   - type: "stats"
-    background: "deep"
     items:
       - value: "400+"
         label: "wzorów listew ramiarskich"
@@ -85,7 +84,6 @@ blocks:
           - "oprawy przestrzenne"
 
   - type: "imageGallery"
-    background: "glass"
     anchor: "ramy"
     eyebrow: "Realizacje"
     heading: "Obrazy i fotografie w ramach"

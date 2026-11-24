@@ -19,7 +19,7 @@ interface Props {
   heading?: string | undefined;
   intro?: string | undefined;
   zoom?: number;
-  background?: 'paper' | 'mist' | 'deep' | 'glass';
+  background?: 'paper' | 'mist';
   tight?: boolean;
   anchor?: string | undefined;
 }
@@ -109,14 +109,5 @@ const routeUrl = geo
     display: inline-flex;
     align-items: center;
     gap: 5px;
-  }
-  .section--deep .map,
-  .section--glass .map {
-    border-color: var(--line-dark);
-    background: rgba(255, 255, 255, 0.04);
-  }
-  .section--deep .map__caption,
-  .section--glass .map__caption {
-    color: #c3d6da;
   }
 </style>

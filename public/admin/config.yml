@@ -86,8 +86,6 @@ section_background: &section_background
   options:
     - { label: Białe, value: paper }
     - { label: Jasnoszare, value: mist }
-    - { label: Ciemne, value: deep }
-    - { label: Ciemne ze szklaną poświatą, value: glass }
 
 section_tight: &section_tight
   label: Mniejsze odstępy

@@ -6,7 +6,7 @@ import Refraction from '../ui/Refraction.astro';
 /**
  * Hero strony głównej: asymetryczny podział 58/42.
  *
- * Po lewej tekst na gradiencie petrol z warstwą refrakcji, po prawej kolaż
+ * Po lewej tekst na białym tle z warstwą refrakcji, po prawej kolaż
  * trzech kadrów przesuniętych względem siebie — jak tafle oparte o stojak
  * w zakładzie. Świadomie bez zdjęcia na pełną szerokość: materiał ze starego
  * serwisu ma 800 px na dłuższym boku i rozjechałby się na dużym ekranie.
@@ -61,7 +61,7 @@ const frames = collage.slice(0, 3);
               </a>
             )}
             {ctaSecondary && (
-              <a class="btn btn--light" href={ctaSecondary.href}>
+              <a class="btn btn--ghost" href={ctaSecondary.href}>
                 {ctaSecondary.label}
                 <Icon name="arrowRight" size={17} />
               </a>

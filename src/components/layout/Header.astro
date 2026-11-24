@@ -2,9 +2,10 @@
 import { navigation, site } from '../../lib/globals';
 import Icon from '../ui/Icon.astro';
 import Logo from '../ui/Logo.astro';
+import Wordmark from '../ui/Wordmark.astro';
 
 /**
- * Nagłówek: jeden ciemny pas, bez osobnego topbaru. Telefon jest przyciskiem,
+ * Nagłówek: jeden biały pas, bez osobnego topbaru. Telefon jest przyciskiem,
  * a nie linijką tekstu w rogu — 90% zleceń w tej firmie zaczyna się telefonem,
  * więc numer ma być największym klikalnym elementem po nazwie firmy.
  */
@@ -21,7 +22,7 @@ function isCurrent(href: string): boolean {
     <a href="/" class="brand" aria-label={`${site.companyName} — strona główna`}>
       <Logo size={34} />
       <span class="brand__text">
-        <span class="brand__name">{site.companyName}</span>
+        <Wordmark class="brand__name" />
         <span class="brand__tag">{site.contactPerson}</span>
       </span>
     </a>

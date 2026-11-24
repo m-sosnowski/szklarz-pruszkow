@@ -20,8 +20,8 @@ hero:
   stats:
     - value: "40 lat"
       label: "na rynku — od 1985 roku"
-    - value: "2–19 mm"
-      label: "grubość szkła w ofercie"
+    - value: "2–6 mm"
+      label: "grubość szkła zwykłego"
     - value: "200 000"
       label: "wzorów do piaskowania"
     - value: "400+"
@@ -77,7 +77,7 @@ blocks:
     image: "/src/assets/images/uslugi/warsztat-01.jpg"
     imageAlt: "Krawędź szkła hartowanego po szlifowaniu"
     checks:
-      - "Wycena od ręki po krótkiej rozmowie telefonicznej"
+      - "Wycena po krótkiej rozmowie telefonicznej"
       - "Pomiar u klienta przy nietypowych kształtach"
       - "Przy większych zamówieniach możliwość negocjacji cen"
       - "Rabaty dla stałych klientów"
@@ -91,7 +91,7 @@ blocks:
     eyebrow: "Asortyment"
     heading: "Szkło i lustra, które mamy na stanie"
     intro: >-
-      Grubości od 2 do 19 mm i pełen przekrój rodzajów. Jeśli czegoś nie ma na miejscu,
+      Szkło zwykłe od 2 do 6 mm i pełen przekrój rodzajów. Jeśli czegoś nie ma na miejscu,
       sprowadzamy — zwykle w kilka dni roboczych.
     groups:
       - title: "Szkło"
@@ -118,7 +118,7 @@ blocks:
           - "brązowe"
           - "grafitowe"
           - "antyczne"
-          - "weneckie (policyjne)"
+          - "weneckie (policyjne) 6 mm"
           - "kolorowe"
       - title: "Obróbka"
         items:
@@ -131,7 +131,6 @@ blocks:
           - "szkło zespolone 2- i 3-szybowe"
 
   - type: "valueCards"
-    background: "deep"
     eyebrow: "Jak pracujemy"
     heading: "Cztery rzeczy, które obiecujemy każdemu zleceniu"
     items:
@@ -140,7 +139,7 @@ blocks:
         body: "Czterdzieści lat w jednym fachu i w jednym mieście. Nie znikamy po montażu."
       - icon: "bolt"
         title: "Szybkość"
-        body: "Proste zlecenia — szyba, lusterko, wymiana kitu na silikon — robimy od ręki."
+        body: "Proste zlecenia — szyba, lusterko, wymiana kitu na silikon — wykonujemy w krótkim terminie."
       - icon: "clock"
         title: "Terminowość"
         body: "Termin podajemy przy wycenie i go dotrzymujemy. Także przy zleceniach dla firm."
@@ -171,7 +170,6 @@ blocks:
       oraz u klienta. Pomiar i montaż realizujemy w Pruszkowie i okolicach:
 
   - type: "imageGallery"
-    background: "glass"
     eyebrow: "Realizacje"
     heading: "Przekrój naszych prac"
     intro: >-
@@ -222,8 +220,8 @@ blocks:
           zamówieniach jest możliwość negocjacji cen, a stali klienci mają rabaty.
       - question: "Wybiła mi się szyba w oknie — na kiedy możecie ją wymienić?"
         answer: >-
-          Szyby pojedyncze do okien drewnianych, plastikowych i aluminiowych zwykle
-          wstawiamy od ręki albo następnego dnia. Szkło zespolone (2- i 3-szybowe)
+          Szyby pojedyncze do okien drewnianych, plastikowych i aluminiowych
+          wstawiamy w krótkim terminie. Szkło zespolone (2- i 3-szybowe)
           jest robione na zamówienie i wymaga kilku dni. Wymieniamy też kit na silikon.
       - question: "Czy wykonujecie szkło o nietypowym kształcie?"
         answer: >-
@@ -241,7 +239,7 @@ blocks:
 
   - type: "cta"
     heading: "Potrzebujesz szkła, lustra albo oprawy?"
-    body: "Zadzwoń — wycenę prostego zlecenia podamy jeszcze w trakcie rozmowy."
+    body: "Zadzwoń i opisz, czego potrzebujesz — przygotujemy wycenę."
     primary:
       label: "602 230 068"
       href: "tel:+48602230068"

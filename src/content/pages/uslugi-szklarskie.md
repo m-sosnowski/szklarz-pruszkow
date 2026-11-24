@@ -4,7 +4,7 @@ slug: "uslugi-szklarskie"
 draft: false
 order: 3
 serviceName: "Usługi szklarskie"
-summary: "Kabiny prysznicowe, szkło do kuchni, lustra na wymiar, balustrady i szklenie okien. Szkło 2–19 mm cięte, szlifowane i fazowane w Pruszkowie."
+summary: "Kabiny prysznicowe, szkło do kuchni, lustra na wymiar, balustrady i szklenie okien. Szkło cięte na wymiar, szlifowane i fazowane w Pruszkowie."
 hero:
   variant: "page"
   eyebrow: "Usługi szklarskie"
@@ -28,8 +28,8 @@ blocks:
     image: "/src/assets/images/uslugi/warsztat-03.jpg"
     imageAlt: "Szklenie okna w zabudowie wnękowej"
     checks:
-      - "Szkło od 2 do 19 mm grubości"
-      - "Lustra od 2 do 6 mm: srebrne, kolorowe i weneckie"
+      - "Szkło zwykłe od 2 do 6 mm grubości"
+      - "Lustra 2–5 mm: srebrne i kolorowe, weneckie 6 mm"
       - "Szkło zespolone 2- i 3-szybowe na zamówienie"
       - "Szklane płyty nagrobne"
 
@@ -61,7 +61,7 @@ blocks:
     eyebrow: "Materiał"
     heading: "Szkło, którym pracujemy"
     intro: >-
-      Posiadamy szkło od 2 do 19 mm grubości. Poniżej rodzaje, które mamy na stanie
+      Posiadamy szkło zwykłe od 2 do 6 mm grubości. Poniżej rodzaje, które mamy na stanie
       albo sprowadzamy na zamówienie w kilka dni roboczych.
     rows:
       - name: "Bezbarwne i kolorowe"
@@ -75,12 +75,11 @@ blocks:
       - name: "Zespolone"
         value: "2-szybowe i 3-szybowe"
       - name: "Lustra"
-        value: "2–6 mm: srebrne, kolorowe, weneckie (policyjne)"
+        value: "2–5 mm: srebrne, kolorowe; weneckie (policyjne) 6 mm"
       - name: "Obróbka"
         value: "cięcie na wymiar, kształty nietypowe, szlif, faza, wiercenie"
 
   - type: "imageGallery"
-    background: "glass"
     anchor: "kabiny"
     eyebrow: "Realizacje"
     heading: "Kabiny prysznicowe i parawany"
@@ -225,7 +224,6 @@ blocks:
         alt: "Szklana ścianka i lustro w pomieszczeniu"
 
   - type: "imageGallery"
-    background: "glass"
     anchor: "balustrady"
     eyebrow: "Realizacje"
     heading: "Balustrady i stopnie szklane"
@@ -325,7 +323,6 @@ blocks:
         alt: "Szklane półki i lustra w zakładzie szklarskim"
 
   - type: "imageGallery"
-    background: "deep"
     eyebrow: "Zakład"
     heading: "Materiał i warsztat"
     intro: >-
@@ -374,12 +371,12 @@ blocks:
           zależnie od tego, co jest wygodniejsze i tańsze w danej sytuacji.
       - question: "Czy robicie lustra weneckie?"
         answer: >-
-          Tak, mamy lustra weneckie (policyjne) w grubościach od 2 do 6 mm.
+          Tak, mamy lustra weneckie (policyjne) o grubości 6 mm.
           Wykonujemy je na wymiar razem z obróbką krawędzi.
 
   - type: "cta"
     heading: "Potrzebujesz szkła na wymiar?"
-    body: "Zadzwoń z wymiarami albo umów pomiar — wycenę podamy od ręki."
+    body: "Zadzwoń z wymiarami albo umów pomiar — przygotujemy wycenę."
     primary:
       label: "602 230 068"
       href: "tel:+48602230068"
@@ -388,7 +385,7 @@ blocks:
       href: "/kontakt"
 seo:
   metaTitle: "Usługi szklarskie Pruszków — SZKLARZ"
-  metaDescription: "Kabiny prysznicowe, szkło do kuchni, lustra na wymiar, balustrady i szklenie okien. Szkło 2–19 mm cięte, szlifowane i fazowane. Pruszków i okolice, od 1985 r."
+  metaDescription: "Kabiny prysznicowe, szkło do kuchni, lustra na wymiar, balustrady i szklenie okien. Szkło cięte na wymiar, szlifowane i fazowane. Pruszków i okolice, od 1985 r."
   keywords:
     - "usługi szklarskie Pruszków"
     - "kabiny prysznicowe na wymiar"
