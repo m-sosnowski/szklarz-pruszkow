@@ -13,10 +13,10 @@ import sharp from 'sharp';
 const OUT_PUBLIC = 'public';
 const OG_DIR = join(OUT_PUBLIC, 'og');
 
-const INK = '#0b1f26';
-const DEEP = '#123640';
-const ACCENT = '#16bfa6';
-const ACCENT_2 = '#7fd9e8';
+const INK = '#1c1c1f';
+const DEEP = '#2c2c31';
+const ACCENT = '#d7141a';
+const ACCENT_2 = '#f07c7f';
 
 /** Sygnet — ten sam rysunek co w src/components/ui/Logo.astro. */
 const mark = (scale: number, x: number, y: number) => `
@@ -74,7 +74,7 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${INK}"/>
-      <stop offset="55%" stop-color="#0f2c34"/>
+      <stop offset="55%" stop-color="#232327"/>
       <stop offset="100%" stop-color="${DEEP}"/>
     </linearGradient>
     <linearGradient id="pane" x1="0" y1="0" x2="1" y2="1">
@@ -108,15 +108,15 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
     Pruszków i okolice
   </text>
 
-  <text x="96" y="470" font-family='${FONT}' font-size="27" fill="#a8c5cb">
+  <text x="96" y="470" font-family='${FONT}' font-size="27" fill="#c9c6c6">
     Kabiny · lustra · szkło do kuchni · oprawa obrazów · piaskowanie
   </text>
 
   <rect x="96" y="512" width="278" height="62" fill="${ACCENT}"/>
   <text x="235" y="553" font-family='${FONT}' font-size="29" font-weight="700"
-        fill="#04252b" text-anchor="middle">602 230 068</text>
+        fill="#ffffff" text-anchor="middle">602 230 068</text>
 
-  <text x="1104" y="553" font-family='${FONT}' font-size="22" fill="#7fa3ac"
+  <text x="1104" y="553" font-family='${FONT}' font-size="22" fill="#a3a0a0"
         text-anchor="end">szklarz.pruszkow.pl · od 1985</text>
 </svg>`;
 

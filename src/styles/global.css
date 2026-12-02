@@ -5,7 +5,7 @@
    wracają w całym serwisie:
      · ostre kanty (radius 3–6 px) zamiast zaokrągleń — szkło się tnie,
      · włosowe linie 1 px zamiast cieni — krawędź tafli, nie karta papieru,
-     · akwamaryna jako akcent — to realny kolor krawędzi szkła float.
+     · czerwień jako akcent — ta sama, co w logotypie „Szklarz".
    ========================================================= */
 
 /* Sora (OFL), font zmienny, dwa subsety. `latin-ext` niesie ą/ć/ę/ł/ń/ś/ź/ż —
@@ -31,28 +31,28 @@
 }
 
 :root {
-  /* --- petrol: baza --- */
-  --ink: #0b1f26;
-  --deep: #123640;
-  --steel: #2e515b;
-  --slate: #56737c;
-  --muted: #5f767e; /* 4,8:1 na bieli — WCAG AA dla drobnego tekstu */
+  /* --- grafit: baza --- */
+  --ink: #1c1c1f;
+  --deep: #2c2c31;
+  --steel: #3e4047;
+  --slate: #5d6068;
+  --muted: #686b73; /* 5,3:1 na bieli — WCAG AA dla drobnego tekstu */
 
   /* --- jasne --- */
   --paper: #ffffff;
-  --mist: #eff5f6;
-  --line: #d8e4e6;
-  --line-soft: #e8f0f1;
+  --mist: #f6f5f5;
+  --line: #e4e2e2;
+  --line-soft: #efeeee;
 
-  /* --- akcent: krawędź szkła --- */
-  --accent: #16bfa6;
-  --accent-600: #0e9d88;
-  --accent-700: #0a7d6d;
-  --accent-2: #7fd9e8;
-  --accent-soft: #e6f8f5;
+  /* --- akcent: czerwień z logotypu --- */
+  --accent: #d7141a;
+  --accent-600: #b51117;
+  --accent-700: #a00f14;
+  --accent-2: #f07c7f;
+  --accent-soft: #fdeeee;
 
-  /* --- logotyp: czerwień ze starego znaku firmy --- */
-  --brand-red: #d7141a;
+  /* --- logotyp: czerwień ze starego znaku firmy (= akcent) --- */
+  --brand-red: var(--accent);
 
   --radius: 4px;
   --radius-l: 6px;
@@ -63,8 +63,8 @@
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 
   /* Poświata zamiast cienia — światło przechodzące przez szkło. */
-  --glow: 0 0 0 1px rgba(22, 191, 166, 0.35), 0 8px 30px rgba(22, 191, 166, 0.16);
-  --lift: 0 12px 40px rgba(11, 31, 38, 0.1);
+  --glow: 0 0 0 1px rgba(215, 20, 26, 0.35), 0 8px 30px rgba(215, 20, 26, 0.16);
+  --lift: 0 12px 40px rgba(28, 28, 31, 0.1);
 }
 
 /* ---------- reset ---------- */
@@ -163,7 +163,7 @@ strong {
   top: 0;
   z-index: 300;
   background: var(--accent);
-  color: #04252b;
+  color: #fff;
   padding: 12px 20px;
   font-weight: 650;
 }
@@ -210,7 +210,7 @@ strong {
 .eyebrow {
   display: inline-block;
   padding: 5px 11px;
-  border: 1px solid rgba(22, 191, 166, 0.4);
+  border: 1px solid rgba(215, 20, 26, 0.4);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.17em;
@@ -247,10 +247,10 @@ strong {
 }
 .btn--primary {
   background: var(--accent);
-  color: #04252b;
+  color: #fff;
 }
 .btn--primary:hover {
-  background: var(--accent-2);
+  background: var(--accent-600);
   box-shadow: var(--glow);
 }
 .btn--dark {
@@ -383,7 +383,7 @@ strong {
   gap: 9px;
   padding: 10px 18px;
   background: var(--accent);
-  color: #04252b;
+  color: #fff;
   font-weight: 700;
   font-size: 0.95rem;
   border-radius: var(--radius);
@@ -391,7 +391,7 @@ strong {
   transition: background 0.2s var(--ease), box-shadow 0.25s var(--ease);
 }
 .header__call:hover {
-  background: var(--accent-2);
+  background: var(--accent-600);
   box-shadow: var(--glow);
 }
 @media (max-width: 560px) {
@@ -667,7 +667,7 @@ strong {
   transition: transform 0.3s var(--ease);
 }
 .card:hover {
-  border-color: #b9d4d7;
+  border-color: #d3d0d0;
   box-shadow: var(--lift);
 }
 .card:hover::after {
@@ -699,7 +699,7 @@ strong {
   justify-content: center;
   width: 44px;
   height: 44px;
-  border: 1px solid rgba(22, 191, 166, 0.32);
+  border: 1px solid rgba(215, 20, 26, 0.32);
   background: var(--accent-soft);
   color: var(--accent-700);
   margin-bottom: 18px;
@@ -998,7 +998,7 @@ strong {
   height: 34px;
   display: grid;
   place-items: center;
-  background: rgba(11, 31, 38, 0.72);
+  background: rgba(28, 28, 31, 0.72);
   color: #fff;
   opacity: 0;
   transition: opacity 0.25s var(--ease);
@@ -1012,7 +1012,7 @@ strong {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: rgba(6, 18, 22, 0.96);
+  background: rgba(14, 14, 16, 0.96);
   display: none;
   align-items: center;
   justify-content: center;
@@ -1036,7 +1036,7 @@ strong {
   align-items: center;
   justify-content: space-between;
   padding: 14px 18px;
-  color: #cfe2e6;
+  color: #e4e2e2;
   font-size: 0.88rem;
 }
 .lightbox__caption {
@@ -1046,7 +1046,7 @@ strong {
   bottom: 0;
   padding: 16px 20px;
   text-align: center;
-  color: #b9d2d7;
+  color: #cbc8c8;
   font-size: 0.9rem;
 }
 .lightbox button {
@@ -1062,7 +1062,7 @@ strong {
 .lightbox button:hover {
   background: var(--accent);
   border-color: var(--accent);
-  color: #04252b;
+  color: #fff;
 }
 .lightbox__nav {
   position: absolute;
@@ -1263,7 +1263,7 @@ strong {
 .field select:focus {
   outline: none;
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(22, 191, 166, 0.16);
+  box-shadow: 0 0 0 3px rgba(215, 20, 26, 0.16);
 }
 .field textarea {
   min-height: 132px;
