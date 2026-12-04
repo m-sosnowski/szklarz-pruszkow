@@ -20,7 +20,7 @@ hero:
   stats:
     - value: "40 lat"
       label: "na rynku — od 1985 roku"
-    - value: "2–6 mm"
+    - value: "2–19 mm"
       label: "grubość szkła zwykłego"
     - value: "200 000"
       label: "wzorów do piaskowania"
@@ -91,7 +91,7 @@ blocks:
     eyebrow: "Asortyment"
     heading: "Szkło i lustra, które mamy na stanie"
     intro: >-
-      Szkło zwykłe od 2 do 6 mm i pełen przekrój rodzajów. Jeśli czegoś nie ma na miejscu,
+      Szkło zwykłe od 2 do 19 mm i pełen przekrój rodzajów. Jeśli czegoś nie ma na miejscu,
       sprowadzamy — zwykle w kilka dni roboczych.
     groups:
       - title: "Szkło"
@@ -145,7 +145,7 @@ blocks:
         body: "Termin podajemy przy wycenie i go dotrzymujemy. Także przy zleceniach dla firm."
       - icon: "award"
         title: "Jakość"
-        body: "Szkło renomowanych hut, szlif i faza wykonywane u nas, bez podzlecania."
+        body: "Szkło renomowanych hut, szlif wykonywany u nas, bez podzlecania."
 
   - type: "richText"
     variant: "panel"

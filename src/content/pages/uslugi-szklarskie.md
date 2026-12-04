@@ -28,7 +28,7 @@ blocks:
     image: "/src/assets/images/uslugi/warsztat-03.jpg"
     imageAlt: "Szklenie okna w zabudowie wnękowej"
     checks:
-      - "Szkło zwykłe od 2 do 6 mm grubości"
+      - "Szkło zwykłe od 2 do 19 mm grubości"
       - "Lustra 2–5 mm: srebrne i kolorowe, weneckie 6 mm"
       - "Szkło zespolone 2- i 3-szybowe na zamówienie"
       - "Szklane płyty nagrobne"
@@ -61,7 +61,7 @@ blocks:
     eyebrow: "Materiał"
     heading: "Szkło, którym pracujemy"
     intro: >-
-      Posiadamy szkło zwykłe od 2 do 6 mm grubości. Poniżej rodzaje, które mamy na stanie
+      Posiadamy szkło zwykłe od 2 do 19 mm grubości. Poniżej rodzaje, które mamy na stanie
       albo sprowadzamy na zamówienie w kilka dni roboczych.
     rows:
       - name: "Bezbarwne i kolorowe"

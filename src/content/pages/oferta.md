@@ -20,7 +20,7 @@ blocks:
         body: >-
           Kabiny prysznicowe i parawany nawannowe, szkło do kuchni, lustra na wymiar,
           balustrady i stopnie szklane, szklenie okien, drzwi, witryn, gablot i regałów.
-          Szkło zwykłe od 2 do 6 mm, cięte na wymiar, szlifowane i fazowane.
+          Szkło zwykłe od 2 do 19 mm, cięte na wymiar, szlifowane i fazowane.
         href: "/uslugi-szklarskie"
         linkLabel: "Zobacz 99 realizacji"
         image: "/src/assets/images/uslugi/kabina-prysznicowa-03.jpg"
@@ -123,7 +123,7 @@ blocks:
     heading: "Czym dysponujemy"
     rows:
       - name: "Grubość szkła zwykłego"
-        value: "2–6 mm"
+        value: "2–19 mm"
       - name: "Grubość luster"
         value: "2–5 mm (srebrne, kolorowe), weneckie 6 mm"
       - name: "Szkło zespolone"
